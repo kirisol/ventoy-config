@@ -1,4 +1,4 @@
-# Ventoy dotfiles
+# Ventoy config
 
 ## TODO:
 
